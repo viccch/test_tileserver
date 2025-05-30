@@ -1,0 +1,15 @@
+/node_modules/
+/node_modules_w/
+/node_modules_l/
+/data_dir/
+/data/
+/test/
+/package/
+/dist/
+/dist_ncc/
+/dist_ncc/
+/dist_ncc_l/
+/dist_ncc_w/
+/front/node_modules/
+/public/
+/.vscode/
